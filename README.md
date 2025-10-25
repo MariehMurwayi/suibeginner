@@ -1,0 +1,2 @@
+# suibeginner
+For learning sui
